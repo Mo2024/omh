@@ -1,0 +1,505 @@
+<nav #navbar class="fixed top-6 left-1/2 -translate-x-1/2 z-50 w-[90%] max-w-6xl">
+  <div class="flex items-center justify-between px-6 py-4
+           bg-zinc-100/80 backdrop-blur-xl
+           rounded-[999px] shadow-md
+           border border-zinc-300">
+
+    <!-- Logo -->
+    <div class="text-zinc-900 font-semibold tracking-tight text-lg md:text-xl">
+      NeoApps
+    </div>
+
+    <button class="w-11 h-11 flex items-center justify-center rounded-full
+               text-2xl text-zinc-800
+               hover:bg-zinc-200 transition-all duration-300 
+               active:scale-95" (click)="toggleMenu()">
+      ☰
+    </button>
+
+  </div>
+
+  <!-- Dropdown Centered Under Navbar -->
+  <div class="absolute left-1/2 -translate-x-1/2 mt-3 w-[90%] max-w-6xl z-50
+         transform origin-top transition-all duration-300 ease-out" [class.opacity-100]="menuOpen"
+    [class.scale-100]="menuOpen" [class.opacity-0]="!menuOpen" [class.scale-95]="!menuOpen"
+    [class.pointer-events-auto]="menuOpen" [class.pointer-events-none]="!menuOpen">
+    <div class="bg-white/90 backdrop-blur-sm rounded-[40px] border border-zinc-200
+              shadow-lg p-4 flex justify-center gap-6 md:gap-8">
+      <!-- Navbar links -->
+      <a href="#projects" (click)="scrollToSection($event, 'projects')" class="text-sm md:text-base font-medium text-zinc-900
+          hover:bg-zinc-100 transition-colors duration-200
+          rounded-lg px-6 py-3">
+        Our Portfolio
+      </a>
+
+      <a href="#contact" (click)="scrollToSection($event, 'contact')" class="text-sm md:text-base font-medium text-zinc-900
+          hover:bg-zinc-100 transition-colors duration-200
+          rounded-lg px-6 py-3">
+        Contact Us
+      </a>
+
+    </div>
+  </div>
+
+
+</nav>
+
+
+
+
+
+
+<section class="min-h-screen flex max-sm:mb-20 items-center bg-white text-zinc-900 relative overflow-hidden">
+
+  <!-- Background gradient -->
+  <div class=" absolute inset-0 bg-gradient-to-b
+              from-indigo-100 via-white to-white"></div>
+
+  <div class="relative max-w-6xl mx-auto px-6 pt-32">
+    <h1 class="text-5xl md:text-6xl font-bold tracking-tight leading-tight">
+      Modern internal systems
+      <span class="text-zinc-500">without spreadsheets or manual work.</span>
+    </h1>
+
+    <p class="mt-6 text-lg text-zinc-600 max-w-2xl">
+      Custom web applications and internal tools that streamline operations,
+      improve visibility, and support smarter decisions.
+    </p>
+
+    <div class="mt-10 flex gap-4">
+      <a (click)="scrollToSection($event, 'projects')" class="px-7 py-3 rounded-2xl
+   bg-indigo-600/90 text-white font-medium shadow-lg shadow-indigo-600/30
+   hover:bg-indigo-600 hover:shadow-indigo-600/40 transition">
+        Our Portfolio
+      </a>
+
+      <a (click)="scrollToSection($event, 'contact')" class="px-7 py-3 rounded-2xl
+   bg-white/60 backdrop-blur text-zinc-900 font-medium border border-zinc-300
+   hover:bg-white/80 transition">
+        Contact Us
+      </a>
+
+    </div>
+
+  </div>
+</section>
+
+
+<section id="projects" class="bg-slate-800 scroll-mt-16 py-12">
+
+  <div class="max-w-6xl mx-auto px-6">
+    <span class=" inline-flex items-center gap-2 text-md font-medium tracking-widest
+             text-white uppercase mb-6">
+      <span class="w-8 h-px bg-white/60"></span>
+      Portfolio
+    </span>
+
+
+
+    <!-- Project -->
+    <div class="grid md:grid-cols-12 gap-10 items-center mb-20">
+
+      <!-- Image -->
+      <div class="md:col-span-5">
+        <img src="/stock-tracker.png" alt="Stock Tracker Dashboard screenshot"
+          class="w-full rounded-2xl border border-slate-700 shadow-lg scale-[1.05]">
+      </div>
+
+
+      <!-- Content -->
+      <div class="md:col-span-7">
+        <h3 class="text-2xl font-semibold mb-4 text-slate-100">
+          Stock Tracker System
+        </h3>
+
+        <p class="text-slate-300 mb-3 max-w-xl">
+          Managing inventory across categories, items, and stock movements
+          was previously done through spreadsheets and manual records,
+          making tracking slow and error-prone.
+        </p>
+
+        <p class="text-slate-300 mb-4 max-w-xl">
+          We developed a centralized Stock Tracker system that handles
+          category management, item management, and stock movement tracking.
+          The system also includes a dashboard with interactive graphs and
+          analytics for monitoring inventory trends and performance.
+        </p>
+
+        <p class="text-slate-200 font-medium mb-4">
+          Result → Accurate stock visibility, streamlined operations, and
+          data-driven decisions.
+        </p>
+
+        <!-- Demo Link -->
+        <a href="https://stock-tracker-f58.pages.dev/dashboard" target="_blank" class="
+    group inline-flex items-center gap-3
+    mt-4 px-7 py-3 rounded-2xl
+    bg-white/10 backdrop-blur-xl
+    border border-white/20
+    text-slate-200 font-medium
+    shadow-lg shadow-black/20
+
+    hover:bg-white/20
+    hover:border-white/40
+    hover:shadow-indigo-500/20
+    hover:-translate-y-0.5
+
+    active:scale-95
+    transition-all duration-300 ease-out
+  ">
+          <span class="relative">
+            Demo
+            <!-- subtle shine -->
+            <span class="absolute inset-0 rounded-xl
+             bg-gradient-to-r from-transparent  to-transparent
+             opacity-0 group-hover:opacity-100
+             blur-sm
+             transition-opacity duration-500"></span>
+          </span>
+        </a>
+
+
+
+      </div>
+
+
+    </div>
+
+    <!-- Divider -->
+    <div class="border-t border-slate-700 my-10"></div>
+
+    <!-- Project -->
+    <div class="grid md:grid-cols-12 gap-10 items-center">
+
+      <!-- Content -->
+      <div class="md:col-span-7">
+        <h3 class="text-2xl font-semibold mb-4 text-slate-100">
+          Al-Ghadeer Institutional Management Platform
+        </h3>
+
+        <p class="text-slate-300 mb-3 max-w-xl">
+          Al-Ghadeer needed a centralized system to replace fragmented and manual educational processes.
+        </p>
+
+        <p class="text-slate-300 mb-3 max-w-xl">
+          We built an internal platform that manages semesters, classes, attendance, and student records,
+          while giving administrators full control and clarity.
+        </p>
+
+        <p class="text-slate-200 font-medium">
+          Result → Streamlined administration and a smoother experience for staff, students, and parents.
+        </p>
+
+        <!-- Demo Link -->
+        <a href="https://stu.alghdr.org" target="_blank" class="
+    group inline-flex items-center gap-3
+    mt-4 px-7 py-3 rounded-2xl
+    bg-white/10 backdrop-blur-xl
+    border border-white/20
+    text-slate-200 font-medium
+    shadow-lg shadow-black/20
+
+    hover:bg-white/20
+    hover:border-white/40
+    hover:shadow-indigo-500/20
+    hover:-translate-y-0.5
+
+    active:scale-95
+    transition-all duration-300 ease-out
+  ">
+          <span class="relative">
+            Demo
+            <!-- subtle shine -->
+            <span class="absolute inset-0 rounded-xl
+             bg-gradient-to-r from-transparent  to-transparent
+             opacity-0 group-hover:opacity-100
+             blur-sm
+             transition-opacity duration-500"></span>
+          </span>
+        </a>
+      </div>
+
+      <!-- Image -->
+      <div class="md:col-span-5">
+        <img src="alghadeer.jpeg" alt="Al-Ghadeer screenshot" class="rounded-2xl border border-slate-700">
+      </div>
+    </div>
+
+    <!-- Divider -->
+    <div class="border-t border-slate-700 my-10"></div>
+
+    <!-- Project -->
+    <div class="grid md:grid-cols-12 gap-10 items-center">
+
+      <!-- Content -->
+      <div class="md:col-span-7">
+        <h3 class="text-2xl font-semibold mb-4 text-slate-100">
+          Artisan Accounting Management System
+        </h3>
+
+        <p class="text-slate-300 mb-3 max-w-xl">
+          Accounting operations were previously managed with spreadsheets and disconnected tools,
+          leading to errors, inconsistencies, and slow reporting.
+        </p>
+
+        <p class="text-slate-300 mb-4 max-w-xl">
+          We developed Artisan, a centralized accounting platform that handles creditors, contractor payments,
+          journal vouchers, and automated financial reports including trial balances, balance sheets, and profit & loss.
+          An Account Master ensures consistency and reduces manual entry errors.
+        </p>
+
+        <p class="text-slate-200 font-medium mb-4">
+          Result → Accurate financial tracking, faster reporting, and reliable insights for better decision-making.
+        </p>
+
+      </div>
+
+      <!-- Image -->
+      <div class="md:col-span-5">
+        <img src="/artisan1.png" alt="Artisan Accounting Management System Screenshot 1"
+          class="w-full mb-6 rounded-2xl border border-slate-700 shadow-lg scale-[1.05]">
+        <img src="/artisan2.png" alt="Artisan Accounting Management System Screenshot 1"
+          class="w-full rounded-2xl border border-slate-700 shadow-lg scale-[1.05]">
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+
+<section class="bg-white py-12 border-t border-zinc-200">
+  <div class="max-w-6xl mx-auto px-6">
+
+    <!-- Header -->
+    <div class="max-w-2xl mb-16">
+      <span class="inline-flex items-center gap-2 text-md font-medium tracking-widest
+                   text-zinc-500 uppercase mb-6">
+        <span class="w-8 h-px bg-zinc-700"></span>
+        Services
+      </span>
+
+      <h2 class="mt-3 text-4xl font-semibold tracking-tight text-zinc-900">
+        How we support day-to-day operations
+      </h2>
+
+      <p class="mt-4 text-zinc-600 text-lg">
+        We provide IT solutions that help teams operate more efficiently,
+        reduce manual effort, and work with clearer, more reliable data.
+      </p>
+    </div>
+
+    <!-- Grid -->
+    <div class="grid md:grid-cols-2 gap-10">
+
+      <!-- Item -->
+      <div class="group flex gap-6">
+        <div class="flex-shrink-0 w-12 h-12 rounded-xl
+                    bg-zinc-100 border border-zinc-200
+                    flex items-center justify-center
+                    text-zinc-700 font-semibold">
+          01
+        </div>
+
+        <div>
+          <h3 class="text-lg font-medium text-zinc-900 mb-1">
+            Operational dashboards
+          </h3>
+          <p class="text-zinc-600 leading-relaxed">
+            Centralized dashboards that bring key metrics,
+            activity, and status into one clear view.
+          </p>
+        </div>
+      </div>
+
+      <!-- Item -->
+      <div class="group flex gap-6">
+        <div class="flex-shrink-0 w-12 h-12 rounded-xl
+                    bg-zinc-100 border border-zinc-200
+                    flex items-center justify-center
+                    text-zinc-700 font-semibold">
+          02
+        </div>
+
+        <div>
+          <h3 class="text-lg font-medium text-zinc-900 mb-1">
+            Process automation
+          </h3>
+          <p class="text-zinc-600 leading-relaxed">
+            Automation of recurring tasks and approvals to
+            improve consistency and reduce operational load.
+          </p>
+        </div>
+      </div>
+
+      <!-- Item -->
+      <div class="group flex gap-6">
+        <div class="flex-shrink-0 w-12 h-12 rounded-xl
+                    bg-zinc-100 border border-zinc-200
+                    flex items-center justify-center
+                    text-zinc-700 font-semibold">
+          03
+        </div>
+
+        <div>
+          <h3 class="text-lg font-medium text-zinc-900 mb-1">
+            Custom business applications
+          </h3>
+          <p class="text-zinc-600 leading-relaxed">
+            Purpose-built web applications tailored to
+            your organization’s structure and requirements.
+          </p>
+        </div>
+      </div>
+
+      <!-- Item -->
+      <div class="group flex gap-6">
+        <div class="flex-shrink-0 w-12 h-12 rounded-xl
+                    bg-zinc-100 border border-zinc-200
+                    flex items-center justify-center
+                    text-zinc-700 font-semibold">
+          04
+        </div>
+
+        <div>
+          <h3 class="text-lg font-medium text-zinc-900 mb-1">
+            Reporting & analysis
+          </h3>
+          <p class="text-zinc-600 leading-relaxed">
+            Structured reports and insights designed to
+            support planning, oversight, and decisions.
+          </p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+
+
+<section class="relative py-32 border-t border-zinc-800 bg-zinc-900/80">
+  <!-- Subtle texture layer -->
+  <div class="absolute inset-0 bg-gradient-to-br
+              from-zinc-900/50 via-transparent to-black/40"></div>
+
+  <div class="relative max-w-6xl mx-auto px-6">
+
+    <!-- Section tag -->
+    <div class="mb-10">
+      <span class="inline-flex items-center gap-2 text-md font-medium tracking-widest
+                   text-zinc-400 uppercase">
+        <span class="w-6 h-px bg-zinc-600"></span>
+        About
+      </span>
+    </div>
+
+    <!-- Layout -->
+    <div class="grid md:grid-cols-12 gap-16 items-start">
+
+      <!-- Left: title -->
+      <div class="md:col-span-5">
+        <h2 class="text-4xl md:text-5xl font-semibold tracking-tight
+                   text-zinc-100 leading-tight">
+          About Neo Apps
+        </h2>
+      </div>
+
+      <!-- Right: content -->
+      <div class="md:col-span-7 space-y-6 text-lg text-zinc-300 leading-relaxed">
+
+        <p>
+          Neo Apps is an IT solutions studio focused on designing and
+          building custom web applications and internal business systems.
+        </p>
+
+        <p>
+          We help organizations replace manual processes, spreadsheets,
+          and disconnected tools with reliable, purpose-built software
+          that supports daily operations and decision-making.
+        </p>
+
+        <p>
+          Our approach starts with understanding real workflows,
+          operational constraints, and technical requirements before
+          development begins. This ensures the systems we deliver are
+          practical, scalable, and easy to adopt.
+        </p>
+
+        <p>
+          Most engagements begin with a focused prototype or pilot,
+          allowing teams to validate the solution early before
+          expanding it into a full production system.
+        </p>
+
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+
+<section id="contact" class="relative py-20 bg-zinc-950 border-t border-zinc-800">
+  <!-- Subtle depth layer -->
+  <div class="absolute inset-0 bg-gradient-to-tr
+              from-zinc-900/40 via-transparent to-indigo-900/10"></div>
+
+  <div class="relative max-w-6xl mx-auto px-6">
+
+    <div class="max-w-3xl">
+
+      <span class="inline-flex items-center gap-2 text-md font-medium tracking-widest
+                   text-zinc-500 uppercase mb-6">
+        <span class="w-8 h-px bg-zinc-700"></span>
+        Contact
+      </span>
+
+      <!-- Headline -->
+      <h2 class="text-4xl md:text-5xl font-semibold tracking-tight
+           text-zinc-100 leading-tight">
+        Let’s talk about your workflow
+        <span class="text-zinc-400 block">
+          and see if we’re a good fit.
+        </span>
+      </h2>
+
+
+
+      <!-- Copy -->
+      <p class="mt-6 text-lg text-zinc-400 max-w-2xl">
+        Reach out if you’d like to discuss a workflow, system,
+        or internal tool you’re considering.
+        We’re happy to offer clarity, even if no project follows.
+      </p>
+
+
+
+      <!-- Actions -->
+      <div class="mt-12 flex flex-col sm:flex-row gap-6 items-start">
+
+        <!-- Email as plain clickable link -->
+        <a href="mailto:youremail@example.com"
+          class="text-zinc-300 hover:text-white transition text-lg md:text-xl font-medium">
+          neo.apps.bh@gmail.com
+        </a>
+
+
+        <!-- Phone -->
+        <div class="text-zinc-400 text-sm leading-relaxed">
+          <div class="uppercase tracking-wider text-zinc-500 text-xs mb-1">
+            Or reach me directly
+          </div>
+          <a href="tel:+97333270527" class="text-zinc-300 hover:text-white transition">
+            +973&nbsp;3327&nbsp;0527
+          </a>
+        </div>
+
+      </div>
+
+
+    </div>
+
+  </div>
+</section>
